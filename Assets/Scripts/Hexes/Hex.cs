@@ -59,6 +59,27 @@ public class Hex : MonoBehaviour
     private bool hasForest;
     public bool HasForest { get { return hasForest; } set { HasForest = value; } }
 
+    [Header("Terrain")]
+    [SerializeField]
+    private Sprite[] terrainSprites;
+
+    [Header("Forest")]
+    [SerializeField]
+    private Sprite[] forestSprites;
+
+    [SerializeField]
+    private string hexName;
+    public string HexName { get { return hexName; } set { hexName = value; } }
+
+    [SerializeField]
+    private int[] resourceYield;
+    public int[] ResourceYield { get { return resourceYield; } set { resourceYield = value; } }
+
+    [Header("Special")]
+    [SerializeField]
+    private bool specialHex;
+    public bool SpecialHex { get { return specialHex; } set { specialHex = value; } }
+
     [SerializeField]
     private int moveCost = 1;
     public int MoveCost { get { return moveCost; } }
