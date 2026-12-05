@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: d97de8dd49005f14ab386ad617a52ff3
+guid: 9def836a2ecf8e14dbd626ee77a15630
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 9218090272787373670
-    second: "\u0E01\u0E32\u0E23\u0E15\u0E31\u0E49\u0E07\u0E2D\u0E32\u0E13\u0E32\u0E19\u0E34\u0E04\u0E21\u0E1A\u0E19\u0E40\u0E01\u0E32\u0E30\u0E40\u0E02\u0E15\u0E23\u0E49\u0E2D\u0E19_0"
+      213: -160165343818912869
+    second: NetherlandIcon_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "\u0E01\u0E32\u0E23\u0E15\u0E31\u0E49\u0E07\u0E2D\u0E32\u0E13\u0E32\u0E19\u0E34\u0E04\u0E21\u0E1A\u0E19\u0E40\u0E01\u0E32\u0E30\u0E40\u0E02\u0E15\u0E23\u0E49\u0E2D\u0E19_0"
+      name: NetherlandIcon_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1672
-        height: 941
+        width: 459
+        height: 476
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 66e99f8734c3def70800000000000000
-      internalID: 9218090272787373670
+      spriteID: b9b6858e77af6cdf0800000000000000
+      internalID: -160165343818912869
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      "\u0E01\u0E32\u0E23\u0E15\u0E31\u0E49\u0E07\u0E2D\u0E32\u0E13\u0E32\u0E19\u0E34\u0E04\u0E21\u0E1A\u0E19\u0E40\u0E01\u0E32\u0E30\u0E40\u0E02\u0E15\u0E23\u0E49\u0E2D\u0E19_0": 9218090272787373670
+      NetherlandIcon_0: -160165343818912869
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
