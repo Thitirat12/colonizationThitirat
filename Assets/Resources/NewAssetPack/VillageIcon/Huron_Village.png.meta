@@ -1,10 +1,13 @@
 fileFormatVersion: 2
-guid: 248cdfc009848ee4b9c723e786831a0c
+guid: 0d9f8f8c2eaf4cb459f3b797d7a45f78
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -3102168645979541079
-    second: "Pop\xE9_0"
+      213: 171579182570782072
+    second: "\u0E15\u0E23\u0E32\u0E2B\u0E21\u0E39\u0E48\u0E1A\u0E49\u0E32\u0E19\u0E40\u0E0A\u0E2D\u0E42\u0E23\u0E01\u0E35\u0E23\u0E34\u0E21\u0E2A\u0E32\u0E22\u0E19\u0E49\u0E33_0"
+  - first:
+      213: -61335619200384711
+    second: "\u0E15\u0E23\u0E32\u0E2B\u0E21\u0E39\u0E48\u0E1A\u0E49\u0E32\u0E19\u0E40\u0E0A\u0E2D\u0E42\u0E23\u0E01\u0E35\u0E23\u0E34\u0E21\u0E2A\u0E32\u0E22\u0E19\u0E49\u0E33_1"
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -46,12 +49,12 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 500
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -100,13 +103,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "Pop\xE9_0"
+      name: "\u0E15\u0E23\u0E32\u0E2B\u0E21\u0E39\u0E48\u0E1A\u0E49\u0E32\u0E19\u0E40\u0E0A\u0E2D\u0E42\u0E23\u0E01\u0E35\u0E23\u0E34\u0E21\u0E2A\u0E32\u0E22\u0E19\u0E49\u0E33_0"
       rect:
         serializedVersion: 2
-        x: 46
-        y: 7
-        width: 417
-        height: 1017
+        x: 0
+        y: 31
+        width: 1223
+        height: 1188
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +118,30 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9a1f80f6d02e2f4d0800000000000000
-      internalID: -3102168645979541079
+      spriteID: 87dbbf38b52916200800000000000000
+      internalID: 171579182570782072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0E15\u0E23\u0E32\u0E2B\u0E21\u0E39\u0E48\u0E1A\u0E49\u0E32\u0E19\u0E40\u0E0A\u0E2D\u0E42\u0E23\u0E01\u0E35\u0E23\u0E34\u0E21\u0E2A\u0E32\u0E22\u0E19\u0E49\u0E33_1"
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 52
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9318b7d4497162ff0800000000000000
+      internalID: -61335619200384711
       vertices: []
       indices: 
       edges: []
@@ -125,7 +150,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -135,7 +160,8 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      "Pop\xE9_0": -3102168645979541079
+      "\u0E15\u0E23\u0E32\u0E2B\u0E21\u0E39\u0E48\u0E1A\u0E49\u0E32\u0E19\u0E40\u0E0A\u0E2D\u0E42\u0E23\u0E01\u0E35\u0E23\u0E34\u0E21\u0E2A\u0E32\u0E22\u0E19\u0E49\u0E33_0": 171579182570782072
+      "\u0E15\u0E23\u0E32\u0E2B\u0E21\u0E39\u0E48\u0E1A\u0E49\u0E32\u0E19\u0E40\u0E0A\u0E2D\u0E42\u0E23\u0E01\u0E35\u0E23\u0E34\u0E21\u0E2A\u0E32\u0E22\u0E19\u0E49\u0E33_1": -61335619200384711
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
