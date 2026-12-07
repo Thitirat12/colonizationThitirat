@@ -15,14 +15,14 @@ MonoBehaviour:
   hexName: Desert
   type: 6
   terrainSprites:
-  - {fileID: 21300000, guid: a120f9ea35b3668468cb91e7d7d5924f, type: 3}
-  - {fileID: 21300000, guid: 68160d681d3b9e144a7605161361443a, type: 3}
-  - {fileID: 21300000, guid: a50aa4e0ae6d3ca4fae63110a3c4d315, type: 3}
-  - {fileID: 21300000, guid: 70c2c81d807653c47b5b5247be87ae1d, type: 3}
+  - {fileID: -5459785180528472425, guid: 0f5e2e15e5ee2cb4188f1e66221ddd27, type: 3}
+  - {fileID: 5321595201449490058, guid: fae7e74d75fd12e47a6e8df64a5f7936, type: 3}
+  - {fileID: -8465910505593726488, guid: 41cf5322e2c3d87478518d4a3801cc6b, type: 3}
+  - {fileID: 8974922088122261701, guid: 5506e84637d35374b9f988136a506125, type: 3}
   forestSprites:
-  - {fileID: 21300000, guid: e62b438e3455a3d41b61deb1f4d61f1a, type: 3}
-  - {fileID: 21300000, guid: 0c6f9fe02657eb448a0512912f3ba589, type: 3}
-  - {fileID: 21300000, guid: abee6e2c4b7eeaf4583701721567d799, type: 3}
-  - {fileID: 21300000, guid: 6e60e4986ead05846a1dce250c394ff3, type: 3}
+  - {fileID: -4006437361253734191, guid: 4fa331d042c8d8142b7eaf0c90e039dc, type: 3}
+  - {fileID: 532494514175253073, guid: 897b3ad89dcd86f448e32876ef9f1597, type: 3}
+  - {fileID: -6120099937087150673, guid: c47b5a9cb9c50e440997669d7992ef14, type: 3}
+  - {fileID: -5939755853125480341, guid: ea50c50bd2041244fb186a90417e4740, type: 3}
   resourceYield: 0100000001000000000000000100000000000000010000000200000000000000
   moveCost: 1

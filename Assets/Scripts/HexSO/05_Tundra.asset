@@ -15,14 +15,14 @@ MonoBehaviour:
   hexName: Tundra
   type: 5
   terrainSprites:
-  - {fileID: 21300000, guid: d4a8745e91da9d54dbf75ef24c7ee1eb, type: 3}
-  - {fileID: 21300000, guid: 311d242da7ce9224fb148be98c39b1a7, type: 3}
-  - {fileID: 21300000, guid: f95bad793efcd024284e16658fe8271f, type: 3}
-  - {fileID: 21300000, guid: 22915cd7b05594c4eb1c38e5cc6f50ca, type: 3}
+  - {fileID: 2359889160950332282, guid: ed3b9823ae8af6a4887c4e4a54dd8a0a, type: 3}
+  - {fileID: -1184348765781459361, guid: cd7e8df446b458f409c806039f036bae, type: 3}
+  - {fileID: 4356074772443680817, guid: c8c477661a7096c4e86458312cb9a61c, type: 3}
+  - {fileID: -920331054880433033, guid: 35f2988778c0e9546ad93c34459b22d5, type: 3}
   forestSprites:
-  - {fileID: 21300000, guid: 4a35c5e30a31ce548a939cfdefe75fb8, type: 3}
-  - {fileID: 21300000, guid: 284c47e0da8234e4e89c382fc348dfbb, type: 3}
-  - {fileID: 21300000, guid: b7954fd58876f7b4da395d97bceb4080, type: 3}
-  - {fileID: 21300000, guid: 98e009daf23d02f44a419396fa6e7180, type: 3}
+  - {fileID: 3692339176513354964, guid: 489c60acfa2c47f4299f960c27f2776a, type: 3}
+  - {fileID: 2820069149260393199, guid: e86e1e1dc72a39347b26e6c29c02b11f, type: 3}
+  - {fileID: -5328416106098019108, guid: 57c17726d309de149b4402287d042b45, type: 3}
+  - {fileID: -5867607118122194033, guid: b39035de7135d5d4b8902ccfa84576b6, type: 3}
   resourceYield: 0100000000000000000000000000000004000000050000000000000000000000
   moveCost: 1

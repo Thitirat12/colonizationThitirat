@@ -15,14 +15,14 @@ MonoBehaviour:
   hexName: Grassland
   type: 1
   terrainSprites:
-  - {fileID: 21300000, guid: 82da5ddd2fd0a144a9ef7c39b22ab023, type: 3}
-  - {fileID: 21300000, guid: 8c40f6718f2212744b1ef7d480efe531, type: 3}
-  - {fileID: 21300000, guid: 16297603a4211fe40a7cfeb61806efb5, type: 3}
-  - {fileID: 21300000, guid: 81e8acae0f598b94ca10d27eeb620c29, type: 3}
+  - {fileID: -6185285927119824848, guid: 3d560ca55e13f3c48b55387df2f08b84, type: 3}
+  - {fileID: 9130132138197550814, guid: efc9d41cfc509cb4991b973487a0aa78, type: 3}
+  - {fileID: -6774440391738149276, guid: ff60d164bb3e61e4a9c590f053cfc919, type: 3}
+  - {fileID: -5807932526421579707, guid: c49e60ff0986f1f40b18b2245e78b889, type: 3}
   forestSprites:
-  - {fileID: 21300000, guid: 9b8e9df5ef6a07d48a613c76c41850ae, type: 3}
-  - {fileID: 21300000, guid: 2f442c6de15f2b94a8da7cf9a57d26ae, type: 3}
-  - {fileID: 21300000, guid: b76e36b9e9c51fc449480118ac30e6c2, type: 3}
-  - {fileID: 21300000, guid: fdb729cbc5cf36049b0db645e8dc042e, type: 3}
+  - {fileID: 8006411352955843546, guid: a068d6b9e726b7d438a0cf26cd979d74, type: 3}
+  - {fileID: 7846403696529356298, guid: 9c17f3391831d8142b3bb62248a3d7db, type: 3}
+  - {fileID: 8416858720029893628, guid: 91578e66a96ff464db831afc01bd9261, type: 3}
+  - {fileID: -6543653819156208598, guid: d995e25d15aa2cd4ebbed305b6dc9a0c, type: 3}
   resourceYield: 0300000000000000050000000000000005000000050000000000000000000000
   moveCost: 1

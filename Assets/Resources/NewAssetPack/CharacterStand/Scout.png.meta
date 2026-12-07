@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 124814def7712c74a975ab33ead1df02
+guid: c56a3844b02c68d46816a34374211ba9
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -6284537290560546572
-    second: "\u0E04\u0E2D\u0E01\u0E21\u0E49\u0E32\u0E0A\u0E19\u0E1A\u0E17\u0E1E\u0E23\u0E49\u0E2D\u0E21\u0E21\u0E49\u0E32\u0E41\u0E25\u0E30\u0E2D\u0E38\u0E1B\u0E01\u0E23\u0E13\u0E4C\u0E1F\u0E32\u0E23\u0E4C\u0E21_0"
+      213: 8334429819810670804
+    second: "ChatGPT_Image_24_\u0E01.\u0E22._2569_21_02_10-removebg-preview_0"
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -46,7 +46,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "\u0E04\u0E2D\u0E01\u0E21\u0E49\u0E32\u0E0A\u0E19\u0E1A\u0E17\u0E1E\u0E23\u0E49\u0E2D\u0E21\u0E21\u0E49\u0E32\u0E41\u0E25\u0E30\u0E2D\u0E38\u0E1B\u0E01\u0E23\u0E13\u0E4C\u0E1F\u0E32\u0E23\u0E4C\u0E21_0"
+      name: "ChatGPT_Image_24_\u0E01.\u0E22._2569_21_02_10-removebg-preview_0"
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 1254
-        height: 1254
+        x: 79
+        y: 1
+        width: 272
+        height: 611
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4f8517291a6d8c8a0800000000000000
-      internalID: -6284537290560546572
+      spriteID: 4d8ec3f63c7d9a370800000000000000
+      internalID: 8334429819810670804
       vertices: []
       indices: 
       edges: []
@@ -125,7 +125,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      "\u0E04\u0E2D\u0E01\u0E21\u0E49\u0E32\u0E0A\u0E19\u0E1A\u0E17\u0E1E\u0E23\u0E49\u0E2D\u0E21\u0E21\u0E49\u0E32\u0E41\u0E25\u0E30\u0E2D\u0E38\u0E1B\u0E01\u0E23\u0E13\u0E4C\u0E1F\u0E32\u0E23\u0E4C\u0E21_0": -6284537290560546572
+      "ChatGPT_Image_24_\u0E01.\u0E22._2569_21_02_10-removebg-preview_0": 8334429819810670804
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

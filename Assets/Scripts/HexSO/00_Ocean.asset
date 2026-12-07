@@ -15,10 +15,10 @@ MonoBehaviour:
   hexName: Ocean
   type: 0
   terrainSprites:
-  - {fileID: 21300000, guid: 574425846cafb814fb5c90091cb4ebe9, type: 3}
-  - {fileID: 21300000, guid: 25ae98f9c2333cc4ab828a7835e1212e, type: 3}
-  - {fileID: 21300000, guid: 2146bd22d55757340a0f1e5b04d4c65c, type: 3}
-  - {fileID: 21300000, guid: 37508a4e417246e4291c37a1034246f6, type: 3}
+  - {fileID: -7566075979110392349, guid: f7d7d2aaedcffd3429149514c4ad8456, type: 3}
+  - {fileID: 2933221192631041847, guid: 3a3d3c60931f90a4aa192fc9e8fa2782, type: 3}
+  - {fileID: -1799233393815972021, guid: 8d304879925094144bb65a66f827c3c5, type: 3}
+  - {fileID: -3050751751897024483, guid: 71dff4369af8d9546b1781ad2d6b1ffa, type: 3}
   forestSprites: []
   resourceYield: 0400000000000000000000000000000000000000000000000000000000000000
   moveCost: 1
